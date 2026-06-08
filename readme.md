@@ -45,6 +45,7 @@ Related Lists:
 
 ## Resources and Frameworks
 - Apache NLPCraft - An API to convert natural language into actions [link](https://nlpcraft.apache.org)
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 - TRIPS
 . Semantic Lexicon [link](http://www.cs.rochester.edu/research/trips/lexicon/browse-ont-lex-ajax.html)
 . semantic parser [link](https://www.cs.rochester.edu/research/cisd/projects/trips/architecture/parser.html)
