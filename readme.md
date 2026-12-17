@@ -207,6 +207,7 @@ OpenCog is an open-source software project aimed at directly confronting the Art
 Create your own chatbot in Go, Java, JavaScript, Perl or Python.
 - [SuperScript](http://superscriptjs.com/) - A dialog system and bot engine for conversational UI's.
 - [BotKit](https://github.com/howdyai/botkit) - Botkit is designed to ease the process of designing and running useful, creative bots that live inside messaging platforms. 
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian rule-based Android chatbot with no AI/LLM: dialogue mounted with Markov chains, word blocks and a PCFG grammar, slang learning and Portuguese POS tagging.
 
 ## Similar lists
 - [awesome nlp](https://github.com/keon/awesome-nlp)
